@@ -12,11 +12,14 @@ main:
   - title: "Projects"
     url: /projects/
 
-  - title: "Skills"
-    url: /skills/
+  - title: "Mentoring"
+    url: /mentoring/
 
   - title: "Talks"
     url: /talks/
+
+  - title: "Skills"
+    url: /skills/
 
   - title: "Teaching"
     url: /teaching/

@@ -28,11 +28,11 @@ class TestNavigationData:
         assert isinstance(data["main"], list), "main should be a list"
 
     def test_navigation_menu_items_count(self, data_dir):
-        """Test that navigation menu has exactly 7 items."""
+        """Test that navigation menu has exactly 8 items."""
         nav_file = data_dir / "navigation.yml"
         with open(nav_file) as f:
             data = yaml.safe_load(f)
-        assert len(data["main"]) == 7, f"Expected 7 nav items, got {len(data['main'])}"
+        assert len(data["main"]) == 8, f"Expected 8 nav items, got {len(data['main'])}"
 
     def test_navigation_menu_items_have_required_fields(self, data_dir):
         """Test that each nav item has 'title' and 'url' fields."""
@@ -56,6 +56,7 @@ class TestNavigationData:
             "/publications/",
             "/experience/",
             "/projects/",
+            "/mentoring/",
             "/skills/",
             "/talks/",
             "/teaching/",

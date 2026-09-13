@@ -37,7 +37,7 @@ class TestPublicationsPageContent:
     """Test content on the publications page."""
 
     def test_publications_page_contains_all_titles(self, site_dir):
-        """Test that publications page lists all 5 publication titles."""
+        """Test that publications page lists all 6 publication titles."""
         pub_page = site_dir / "publications" / "index.html"
         if not pub_page.exists():
             pytest.skip("Publications page not found")
@@ -50,6 +50,7 @@ class TestPublicationsPageContent:
             "Adsorption Isotherm",  # 2024-langmuir-adsorption-isotherm
             "Polyelectrolyte Association",  # 2024-macromolecules
             "Binding Modes",  # 2025-langmuir
+            "Reaction Property Prediction",  # 2026-chemeleon-rxn-pretraining
         ]
 
         for title in expected_titles:
@@ -63,6 +64,7 @@ class TestPublicationsPageContent:
             ("2024-langmuir-adsorption-isotherm", "Langmuir"),
             ("2024-macromolecules-polyelectrolyte", "Macromolecules"),
             ("2025-langmuir-binding-modes", "Langmuir"),
+            ("2026-chemeleon-rxn-pretraining", "ChemRxiv"),
         ]
 
         for slug, expected_venue in publication_slugs:
@@ -184,4 +186,44 @@ class TestResearchPageContent:
 
         assert len(publication_links) > 0, (
             "Research page should have links to publications"
+        )
+
+
+class TestMentoringPageContent:
+    """Test content on the mentoring page."""
+
+    def test_mentoring_page_mentions_cds_program(self, site_dir):
+        """Test that mentoring page mentions the Berkeley Data Science Discovery program."""
+        mentoring_page = site_dir / "mentoring" / "index.html"
+        if not mentoring_page.exists():
+            pytest.skip("Mentoring page not found")
+
+        content = mentoring_page.read_text()
+        assert "Data Science Discovery" in content, (
+            "Mentoring page missing 'Data Science Discovery'"
+        )
+
+    def test_mentoring_page_lists_sample_projects(self, site_dir):
+        """Test that mentoring page lists both sample student projects."""
+        mentoring_page = site_dir / "mentoring" / "index.html"
+        if not mentoring_page.exists():
+            pytest.skip("Mentoring page not found")
+
+        content = mentoring_page.read_text()
+        assert "Agents in the Loop" in content, (
+            "Mentoring page missing 'Agents in the Loop' project"
+        )
+        assert "Mixture-of-Experts" in content, (
+            "Mentoring page missing 'Mixture-of-Experts' project"
+        )
+
+    def test_mentoring_page_does_not_claim_icml_authorship(self, site_dir):
+        """Test that the ICML paper is framed as acknowledgment-only, not authorship."""
+        mentoring_page = site_dir / "mentoring" / "index.html"
+        if not mentoring_page.exists():
+            pytest.skip("Mentoring page not found")
+
+        content = mentoring_page.read_text()
+        assert "not an author" in content, (
+            "Mentoring page should explicitly state non-authorship on the ICML paper"
         )
