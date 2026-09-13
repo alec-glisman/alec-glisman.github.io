@@ -15,14 +15,60 @@ redirect_from:
 
 ### Senior AI/ML Scientist, Merck & Co.
 
+</div>
+
+<div class="hero-wrapper hex-bg">
+  <div class="hero-icon-column">
+    <div class="hero-icon-item">
+      {% include domain-icons.html icon="ai" size="26" label="AI and Machine Learning" %}
+      <span class="hero-icon-label">AI/ML</span>
+    </div>
+    <div class="hero-icon-divider"></div>
+    <div class="hero-icon-item">
+      {% include domain-icons.html icon="physics" size="26" label="Physics" %}
+      <span class="hero-icon-label">Physics</span>
+    </div>
+    <div class="hero-icon-divider"></div>
+    <div class="hero-icon-item">
+      {% include domain-icons.html icon="drug" size="26" label="Drug Design" %}
+      <span class="hero-icon-label">Drug Design</span>
+    </div>
+    <div class="hero-icon-divider"></div>
+    <div class="hero-icon-item">
+      {% include domain-icons.html icon="fluids" size="26" label="Fluid Dynamics" %}
+      <span class="hero-icon-label">Fluids</span>
+    </div>
+  </div>
+
+  <div class="hero-intro" markdown="1">
+
 I apply generative AI and physics-based simulation to design and optimize small-molecule therapeutics, combining cheminformatics, deep learning, and molecular simulation to optimize potency, selectivity, and ADMET properties during lead optimization's design-make-test-analyze cycles.
 
 <a href="/research/" class="btn--primary-cta">View Research</a>
 <a href="https://www.linkedin.com/in/alec-glisman" class="btn--outline-cta">Contact</a>
 
+  </div>
 </div>
 
-<p class="proof-strip">Ph.D., Chemical Engineering, Caltech &rsquo;24 | 7+ years in computational molecular and physics simulation, including 4+ years applying AI/ML and 2 years in industry drug discovery at Merck | 5 peer-reviewed publications | 25th of 100 finalists in the OpenADMET Blind Challenge</p>
+<div class="proof-strip">
+  <div class="proof-strip__item">
+    <span class="proof-strip__value">Ph.D.</span>
+    <span class="proof-strip__label">Chemical Engineering, Caltech &rsquo;24</span>
+  </div>
+  <div class="proof-strip__item">
+    <span class="proof-strip__value">7+</span>
+    <span class="proof-strip__label">Years in computational molecular &amp; physics simulation</span>
+    <span class="proof-strip__detail">incl. 4+ yrs applying AI/ML, 2 yrs in industry drug discovery (Merck)</span>
+  </div>
+  <div class="proof-strip__item">
+    <span class="proof-strip__value">5</span>
+    <span class="proof-strip__label">Peer-reviewed publications</span>
+  </div>
+  <div class="proof-strip__item">
+    <span class="proof-strip__value">25<span class="proof-strip__value-sub">/100</span></span>
+    <span class="proof-strip__label">OpenADMET Blind Challenge rank</span>
+  </div>
+</div>
 
 ## Research Highlights
 
