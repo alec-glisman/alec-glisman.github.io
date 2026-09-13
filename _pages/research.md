@@ -19,50 +19,8 @@ My work sits at the intersection of physics-based simulation, machine learning, 
 A drug candidate must be potent, selective, safe, metabolically stable, and possible to synthesize. Optimizing all of these properties at once is the central challenge of molecular design. I develop generative models that tackle this multi-parameter optimization through R-group optimization, core-hopping, and knowledge-based molecular design, working directly with medicinal chemistry teams to accelerate design-make-test-analyze cycles. Early SMILES-based RNN approaches generated chemically valid but often practically inaccessible molecules. I transitioned to GFlowNet-based architectures that generate molecules exclusively over validated reaction templates using commercially available building blocks, ensuring every proposed compound carries a reviewable synthetic route. Predictive property models serve as reward functions that teach the generative models which regions of chemical space to explore, and multi-stage curriculum learning guides training from broad chemical validity toward the full multi-parameter objective.
 
 </div>
-<figure class="pub-card-figure">
-  <svg viewBox="0 0 170 130" xmlns="http://www.w3.org/2000/svg" aria-label="Synthesis-constrained generative design: core scaffold with R-group attachment via reaction templates" role="img">
-    <!-- Core scaffold — hexagonal ring -->
-    <polygon points="60,35 78,25 96,35 96,55 78,65 60,55" fill="rgba(14,165,201,0.10)" stroke="#0EA5C9" stroke-width="1.5" stroke-linejoin="round"/>
-    <!-- Scaffold atom nodes -->
-    <circle cx="60" cy="35" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <circle cx="78" cy="25" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <circle cx="96" cy="35" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <circle cx="96" cy="55" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <circle cx="78" cy="65" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <circle cx="60" cy="55" r="3.5" fill="rgba(14,165,201,0.18)" stroke="#0EA5C9" stroke-width="1"/>
-    <!-- Side chain from scaffold -->
-    <line x1="60" y1="35" x2="42" y2="25" stroke="#0EA5C9" stroke-width="1.2" opacity="0.5"/>
-    <circle cx="42" cy="25" r="3" fill="rgba(14,165,201,0.12)" stroke="#0EA5C9" stroke-width="1"/>
-    <line x1="42" y1="25" x2="28" y2="30" stroke="#0EA5C9" stroke-width="1.2" opacity="0.5"/>
-    <circle cx="28" cy="30" r="3" fill="rgba(14,165,201,0.12)" stroke="#0EA5C9" stroke-width="1"/>
-    <!-- R-group site 1 (right, from scaffold) — dashed circle -->
-    <line x1="96" y1="35" x2="116" y2="28" stroke="#0EA5C9" stroke-width="1.2" opacity="0.5"/>
-    <circle cx="124" cy="25" r="9" fill="none" stroke="#0EA5C9" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.6"/>
-    <text x="124" y="28" text-anchor="middle" font-size="8" font-family="Outfit, sans-serif" fill="#0EA5C9" opacity="0.8">R₁</text>
-    <!-- R-group site 2 (bottom, from scaffold) — dashed circle -->
-    <line x1="78" y1="65" x2="78" y2="82" stroke="#0EA5C9" stroke-width="1.2" opacity="0.5"/>
-    <circle cx="78" cy="92" r="9" fill="none" stroke="#0EA5C9" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.6"/>
-    <text x="78" y="95" text-anchor="middle" font-size="8" font-family="Outfit, sans-serif" fill="#0EA5C9" opacity="0.8">R₂</text>
-    <!-- Building block 1 — approaching R1 via reaction arrow -->
-    <circle cx="152" cy="18" r="4" fill="rgba(27,42,74,0.12)" stroke="#1B2A4A" stroke-width="1"/>
-    <line x1="152" y1="18" x2="158" y2="28" stroke="#1B2A4A" stroke-width="1" opacity="0.5"/>
-    <circle cx="158" cy="28" r="3.5" fill="rgba(27,42,74,0.10)" stroke="#1B2A4A" stroke-width="1"/>
-    <line x1="158" y1="28" x2="152" y2="38" stroke="#1B2A4A" stroke-width="1" opacity="0.5"/>
-    <circle cx="152" cy="38" r="3" fill="rgba(27,42,74,0.08)" stroke="#1B2A4A" stroke-width="1"/>
-    <!-- Reaction arrow to R1 -->
-    <line x1="143" y1="25" x2="135" y2="25" stroke="#1B2A4A" stroke-width="1.2" opacity="0.5"/>
-    <path d="M137,22 L133,25 L137,28" fill="none" stroke="#1B2A4A" stroke-width="1.2" opacity="0.5"/>
-    <!-- Building block 2 — approaching R2 via reaction arrow -->
-    <circle cx="112" cy="105" r="4" fill="rgba(27,42,74,0.12)" stroke="#1B2A4A" stroke-width="1"/>
-    <line x1="112" y1="105" x2="120" y2="112" stroke="#1B2A4A" stroke-width="1" opacity="0.5"/>
-    <circle cx="120" cy="112" r="3.5" fill="rgba(27,42,74,0.10)" stroke="#1B2A4A" stroke-width="1"/>
-    <!-- Reaction arrow to R2 -->
-    <line x1="102" y1="98" x2="92" y2="94" stroke="#1B2A4A" stroke-width="1.2" opacity="0.5"/>
-    <path d="M95,91 L90,93 L93,97" fill="none" stroke="#1B2A4A" stroke-width="1.2" opacity="0.5"/>
-    <!-- "Rxn" label -->
-    <text x="148" y="12" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.55">rxn</text>
-    <text x="122" y="118" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.55">rxn</text>
-  </svg>
+<figure class="pub-card-figure pub-card-figure--schematic">
+  {% include schematic-rgroup-design.svg %}
   <figcaption>Synthesis-constrained R-group design</figcaption>
 </figure>
 </div>
@@ -83,43 +41,8 @@ In a related collaboration with Merck colleagues, we developed CheMeleon-Rxn, a 
 **Key paper:** [ChemRxiv 2026](/publications/2026-chemeleon-rxn-pretraining) | **Leaderboard:** [OpenADMET-ExpansionRx Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) | **Code:** [OpenADMET-ExpansionRx-Blind-Challenge](https://github.com/alec-glisman/OpenADMET-ExpansionRx-Blind-Challenge)
 
 </div>
-<figure class="pub-card-figure">
-  <svg viewBox="0 0 170 130" xmlns="http://www.w3.org/2000/svg" aria-label="Multi-architecture benchmarking: molecule input to parallel models producing property predictions" role="img">
-    <!-- Input molecule (small graph) -->
-    <circle cx="22" cy="52" r="5" fill="rgba(14,165,201,0.15)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <circle cx="14" cy="64" r="4" fill="rgba(14,165,201,0.12)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <circle cx="30" cy="64" r="4" fill="rgba(14,165,201,0.12)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <circle cx="22" cy="74" r="3.5" fill="rgba(14,165,201,0.10)" stroke="#0EA5C9" stroke-width="1"/>
-    <line x1="22" y1="52" x2="14" y2="64" stroke="#0EA5C9" stroke-width="1" opacity="0.5"/>
-    <line x1="22" y1="52" x2="30" y2="64" stroke="#0EA5C9" stroke-width="1" opacity="0.5"/>
-    <line x1="14" y1="64" x2="22" y2="74" stroke="#0EA5C9" stroke-width="1" opacity="0.5"/>
-    <line x1="30" y1="64" x2="22" y2="74" stroke="#0EA5C9" stroke-width="1" opacity="0.5"/>
-    <!-- Diverging arrows from molecule to models -->
-    <line x1="36" y1="55" x2="52" y2="35" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <line x1="36" y1="63" x2="52" y2="63" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <line x1="36" y1="71" x2="52" y2="91" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <!-- Model A box (top) -->
-    <rect x="54" y="24" width="52" height="20" rx="3" fill="rgba(14,165,201,0.08)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <text x="80" y="37" text-anchor="middle" font-size="7" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.7">Trees</text>
-    <!-- Model B box (middle) -->
-    <rect x="54" y="52" width="52" height="20" rx="3" fill="rgba(14,165,201,0.12)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <text x="80" y="65" text-anchor="middle" font-size="7" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.7">MPNN</text>
-    <!-- Model C box (bottom) -->
-    <rect x="54" y="80" width="52" height="20" rx="3" fill="rgba(14,165,201,0.08)" stroke="#0EA5C9" stroke-width="1.2"/>
-    <text x="80" y="93" text-anchor="middle" font-size="7" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.7">Foundation</text>
-    <!-- Converging arrows from models to prediction -->
-    <line x1="108" y1="35" x2="124" y2="55" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <line x1="108" y1="63" x2="124" y2="63" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <line x1="108" y1="91" x2="124" y2="71" stroke="#0EA5C9" stroke-width="1" opacity="0.35"/>
-    <!-- Prediction output — bar chart motif -->
-    <rect x="128" y="68" width="7" height="22" rx="1" fill="rgba(14,165,201,0.25)" stroke="#0EA5C9" stroke-width="0.8"/>
-    <rect x="138" y="50" width="7" height="40" rx="1" fill="rgba(14,165,201,0.35)" stroke="#0EA5C9" stroke-width="0.8"/>
-    <rect x="148" y="58" width="7" height="32" rx="1" fill="rgba(14,165,201,0.20)" stroke="#0EA5C9" stroke-width="0.8"/>
-    <!-- Labels -->
-    <text x="22" y="18" text-anchor="middle" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.5">molecule</text>
-    <text x="80" y="16" text-anchor="middle" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.5">models</text>
-    <text x="142" y="42" text-anchor="middle" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.5">ADMET</text>
-  </svg>
+<figure class="pub-card-figure pub-card-figure--schematic">
+  {% include schematic-multi-arch-benchmarking.svg %}
   <figcaption>Multi-architecture benchmarking</figcaption>
 </figure>
 </div>

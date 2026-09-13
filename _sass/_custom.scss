@@ -979,3 +979,22 @@ html { scroll-behavior: smooth; }
   display: block;
 }
 
+/* --- SCHEMATIC FIGURES: 20% larger than the default pub-card-figure size --- */
+.pub-card-figure--schematic {
+  width: 204px;
+
+  svg { height: 156px; }
+}
+
+.research-card--home .pub-card-figure--schematic {
+  width: 264px;
+
+  svg { height: 202px; }
+}
+
+@media (max-width: 600px) {
+  .pub-card-figure--schematic svg { height: 216px; }
+
+  .research-card--home .pub-card-figure--schematic svg { height: 240px; }
+}
+
