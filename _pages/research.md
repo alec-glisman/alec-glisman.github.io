@@ -140,7 +140,7 @@ Lipid membranes are unusual materials. Lipids flow in-plane as a two-dimensional
 ### Mentoring &amp; Student Research
 <span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Drug Discovery</span>
 
-Alongside my own research, I co-mentor student teams in UC Berkeley's Data Science Discovery program on AI/ML projects relevant to drug discovery, an ongoing collaboration that has now involved close to 20 students across five projects over three semesters. One project, *Agents in the Loop for Small Molecule Drug Design*, won a Research and Storytelling Award at the CDSS Data Discovery spring symposium (Spring 2026), recognizing the student team's work and presentation alongside its mentoring team of five from Merck.
+Alongside my own research, I co-mentor student teams in UC Berkeley's Data Science Discovery program on AI/ML projects relevant to drug discovery, an ongoing collaboration that has now involved close to 20 students across five projects over three semesters. One project, *Agents in the Loop for Small Molecule Drug Design*, won a Research and Storytelling Award at the CDSS Data Discovery spring symposium (Spring 2026). The award recognizes the student team's work and presentation, alongside its five-person mentoring team from Merck.
 
 **Poster:** [Agents in the Loop for Small Molecule Drug Design](https://cdss.berkeley.edu/project/agents-loop-small-molecule-drug-design) | **More:** [Mentoring](/mentoring/)
 
