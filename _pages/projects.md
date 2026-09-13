@@ -12,6 +12,26 @@ Selected software projects. Full list on [GitHub](https://github.com/alec-glisma
 
 <div class="project-card" markdown="1">
 
+<img src="/assets/images/2026-chemeleon-rxn-toc-graphic.png" alt="CheMeleon-Rxn overview" class="project-card-img">
+
+### CheMeleon-Rxn
+
+Pre-trained reaction graph neural network foundation model for low-data reaction property prediction. Adapts descriptor-regression pre-training to condensed graphs of reaction, achieving best-or-tied-best performance on seven of eight benchmark tasks spanning activation energies, enthalpies, yields, and rate coefficients.
+
+<div class="project-tags">
+  <span class="skill-tag">Python</span>
+  <span class="skill-tag">PyTorch</span>
+  <span class="skill-tag">Graph Neural Networks</span>
+  <span class="skill-tag">Cheminformatics</span>
+</div>
+<div class="project-links">
+  <a href="https://github.com/alec-glisman/chemeleon-rxn"><i class="fab fa-github"></i> GitHub</a>
+</div>
+
+</div>
+
+<div class="project-card" markdown="1">
+
 <img src="/assets/images/openadmet.png" alt="OpenADMET logo" class="project-card-img project-card-img--logo">
 
 ### OpenADMET-ExpansionRx

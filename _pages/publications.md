@@ -14,6 +14,28 @@ Peer-reviewed publications in soft matter physics, molecular simulation, and com
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
 
+### [Descriptor-Based Pre-Training Improves Reaction Property Prediction](https://doi.org/10.26434/chemrxiv.15008692/v1)
+<span class="research-badge research-badge--physics">ChemRxiv (preprint) | 2026</span>
+<span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Cheminformatics</span>
+
+Introduces CheMeleon-Rxn, a pre-trained foundation model for reaction property prediction. Pre-training a reaction graph neural network on ~2 million reactions via descriptor regression, then fine-tuning on small labeled datasets, gives best-or-tied-best performance on seven of eight low-data benchmarks spanning activation energies, enthalpies, yields, and rate coefficients.
+
+**Authors:** Akshat Shirish Zalte, Cheng Fang, Yiting Zheng, Essam Metwally, Alan Cheng, Alec Glisman, Hao-Wei Pang
+
+[DOI](https://doi.org/10.26434/chemrxiv.15008692/v1) | [PDF](/assets/files/2026-chemeleon-rxn-pretraining.pdf) | [Code](https://github.com/alec-glisman/chemeleon-rxn)
+
+</div>
+<figure class="pub-card-figure">
+  <a href="https://doi.org/10.26434/chemrxiv.15008692/v1"><img src="/assets/images/2026-chemeleon-rxn-toc-graphic.png" alt="CheMeleon-Rxn: pre-training a reaction graph neural network on 2 million reactions via descriptor regression, then fine-tuning for reaction property prediction"></a>
+  <figcaption>CheMeleon-Rxn overview</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="research-card">
+<div class="pub-card-inner">
+<div class="pub-card-body" markdown="1">
+
 ### [Binding Modes and Water-Mediation of Polyelectrolyte Adsorption to a Neutral CaCO₃ Surface](https://doi.org/10.1021/acs.langmuir.4c03301)
 <span class="research-badge research-badge--physics">Langmuir | 2025</span>
 <span class="research-badge research-badge--sim">Simulation</span><span class="research-badge research-badge--drug">Chemistry</span>

@@ -52,6 +52,8 @@ Student team: Samantha Alonso, Surya Appana, Ameya Kiwalkar, and Hilary Wang, me
 
 <div class="section-divider" aria-hidden="true"></div>
 
+## Other Mentee Research
+
 <div class="research-card reveal" style="transition-delay: 0.1s">
 <i class="fas fa-flask card-icon"></i>
 <div class="pub-card-inner">

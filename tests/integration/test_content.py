@@ -120,6 +120,7 @@ class TestProjectsPageContent:
         content = projects_page.read_text()
 
         expected_projects = [
+            "CheMeleon-Rxn",
             "DDPM",
             "OpenADMET",
             "Polyelectrolyte",  # Analysis-Polyelectrolyte
