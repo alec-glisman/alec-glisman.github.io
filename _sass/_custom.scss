@@ -160,11 +160,9 @@ h3 {
   padding: 0.9em 1em;
   border-radius: 8px;
   border: 1px solid transparent;
-  transition: transform 0.2s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+  transition: border-color 0.2s ease;
 
   &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1);
     border-color: rgba(14, 165, 201, 0.2);
   }
 }
@@ -198,7 +196,7 @@ h3 {
   padding: 1.4em 1.6em;
   margin-bottom: 1.75em;
   box-shadow: 0 1px 3px rgba(27, 42, 74, 0.05), 0 4px 14px rgba(27, 42, 74, 0.07);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-left-color 0.2s ease;
+  transition: box-shadow 0.25s ease, border-left-color 0.2s ease;
 
   h3 {
     font-family: 'Syne', sans-serif;
@@ -215,7 +213,6 @@ h3 {
   p:last-child { margin-bottom: 0; }
 
   &:hover {
-    transform: translateY(-3px);
     box-shadow: 0 6px 20px rgba(27, 42, 74, 0.12), 0 14px 36px rgba(27, 42, 74, 0.1);
     border-left-color: darken(#0EA5C9, 8%);
   }
@@ -244,7 +241,6 @@ h3 {
     background: #F8FAFC;
     padding: 6px;
     display: block;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
   figcaption {
@@ -254,11 +250,6 @@ h3 {
     margin-top: 0.35em;
     font-family: 'Outfit', sans-serif;
     line-height: 1.3;
-  }
-
-  &:hover img {
-    transform: scale(1.03);
-    box-shadow: 0 4px 12px rgba(27, 42, 74, 0.12);
   }
 }
 
@@ -404,13 +395,12 @@ h3 {
   border-radius: 20px;
   background: rgba(14, 165, 201, 0.06);
   letter-spacing: 0.01em;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 
   &:hover {
     background: #0EA5C9;
     color: #FFFFFF;
     border-color: #0EA5C9;
-    transform: translateY(-1px);
   }
 }
 
@@ -594,26 +584,11 @@ h3 {
   margin-bottom: 1.5em;
   position: relative;
   overflow: hidden;
-  transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
-
-  &::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, #0EA5C9 0%, #1B2A4A 100%);
-    opacity: 0;
-    transition: opacity 0.25s ease;
-  }
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
 
   &:hover {
     border-color: rgba(14, 165, 201, 0.35);
     box-shadow: 0 8px 28px rgba(14, 165, 201, 0.12);
-    transform: translateY(-3px);
-
-    &::after { opacity: 1; }
   }
 
   h3 {
@@ -649,18 +624,6 @@ h3 {
 
   .project-tags { margin-top: 0.6em; }
 }
-
-/* --- SCROLL-REVEAL ANIMATIONS --- */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
-
-  &.is-visible { opacity: 1; transform: translateY(0); }
-}
-
-/* Graceful degradation: no-JS sees content normally */
-.no-js .reveal { opacity: 1; transform: none; }
 
 /* --- BODY BACKGROUND --- */
 body { background-color: #F8FAFC; }
@@ -735,35 +698,6 @@ html { scroll-behavior: smooth; }
    VISUAL ENHANCEMENT — Shared design system elements
    ========================================================================== */
 
-/* --- HEX BACKGROUND PATTERN --- */
-.hex-bg {
-  position: relative;
-
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='46'%3E%3Cpolygon points='20,0 40,11.5 40,34.5 20,46 0,34.5 0,11.5' fill='none' stroke='%231B2A4A' stroke-width='1' transform='rotate(15 20 23)'/%3E%3C/svg%3E");
-    background-size: 40px 46px;
-    opacity: 0.035;
-    pointer-events: none;
-    z-index: 0;
-  }
-
-  /* Ensure content sits above the pattern */
-  > * { position: relative; z-index: 1; }
-}
-
-/* --- SECTION DIVIDER --- */
-.section-divider {
-  height: 20px;
-  margin: 1.5rem 0;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 20'%3E%3Cpath d='M0 10 Q300 0 600 10 T1200 10' fill='none' stroke='%230EA5C9' stroke-width='1' opacity='0.2'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  background-position: center;
-}
-
 /* --- HOME HERO (identity authority statement) --- */
 .hero-authority {
   margin-bottom: 1.75em;
@@ -785,179 +719,15 @@ html { scroll-behavior: smooth; }
   }
 }
 
-/* --- HERO INTRO BOX (icon column + intro paragraph, home hero) --- */
-.hero-wrapper {
-  display: flex;
-  align-items: stretch;
-  gap: 1.2rem;
-  margin-bottom: 1.5em;
-}
-
-@media (max-width: 600px) {
-  .hero-wrapper {
-    flex-direction: column;
-    gap: 0.8rem;
-  }
-}
-
-.hero-icon-column {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  padding: 0.8rem 0.9rem;
-  background: rgba(27, 42, 74, 0.03);
-  border-radius: 10px;
-  flex-shrink: 0;
-  min-width: 62px;
-}
-
-.hero-icon-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-}
-
-.hero-icon-label {
-  font-size: 0.48rem;
-  font-family: 'Outfit', sans-serif;
-  color: #6B7280;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
-}
-
-.hero-icon-divider {
-  width: 18px;
-  height: 1px;
-  background: rgba(14, 165, 201, 0.15);
-}
-
-@media (max-width: 600px) {
-  .hero-icon-column {
-    flex-direction: row;
-    gap: 1rem;
-    padding: 0.6rem 1rem;
-    justify-content: center;
-  }
-
-  .hero-icon-divider {
-    width: 1px;
-    height: 18px;
-  }
-
-  .hero-icon-item svg {
-    width: 22px;
-    height: 22px;
-  }
-}
-
-.hero-intro {
-  position: relative;
-  padding: 1.4em 1.75em;
-  border-radius: 0 10px 10px 0;
-  border-left: 3px solid rgba(14, 165, 201, 0.6);
-  background: linear-gradient(
-    135deg,
-    rgba(14, 165, 201, 0.05) 0%,
-    rgba(27, 42, 74, 0.02) 55%,
-    transparent 100%
-  );
-
-  p {
-    margin-bottom: 0.75em;
-    font-size: 0.96em;
-    line-height: 1.7;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-  }
-}
-
-/* --- PROOF STRIP (quantified credibility band, home hero) --- */
+/* --- PROOF STRIP (credentials line, home hero) --- */
 .proof-strip {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  background-image: linear-gradient(135deg, #1B2A4A 0%, #1E3057 50%, #243454 100%);
-  border-radius: 10px;
-  padding: 1.6em 0.5em;
-  margin-bottom: 1.5em;
-  box-shadow: 0 10px 24px rgba(27, 42, 74, 0.22), 0 2px 6px rgba(27, 42, 74, 0.15);
-
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 1.5em;
-    right: 1.5em;
-    height: 2px;
-    background: linear-gradient(90deg, #0EA5C9 0%, rgba(14, 165, 201, 0) 100%);
-    border-radius: 0 0 2px 2px;
-  }
-}
-
-.proof-strip__item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 0 0.9em;
-  border-left: 1px solid rgba(255, 255, 255, 0.14);
-
-  &:first-child { border-left: none; }
-}
-
-.proof-strip__value {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.85em;
-  color: #FFFFFF;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-}
-
-.proof-strip__value-sub {
-  font-size: 0.5em;
-  font-weight: 500;
-  color: #0EA5C9;
-}
-
-.proof-strip__label {
   font-family: 'Outfit', sans-serif;
-  font-size: 0.74em;
-  font-weight: 500;
-  color: #A9BAD1;
-  line-height: 1.4;
-  margin-top: 0.4em;
-}
-
-.proof-strip__detail {
-  font-family: 'Outfit', sans-serif;
-  font-size: 0.64em;
-  font-weight: 400;
-  color: rgba(169, 186, 209, 0.75);
-  line-height: 1.4;
-  margin-top: 0.35em;
-}
-
-@media (max-width: 600px) {
-  .proof-strip {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: 1.3em;
-  }
-
-  .proof-strip__item {
-    border-left: none;
-
-    &:nth-child(n+3) {
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      padding-top: 1.1em;
-    }
-  }
+  font-size: 0.85em;
+  color: #4B5563;
+  line-height: 1.6;
+  padding-top: 0.9em;
+  margin-bottom: 1.75em;
+  border-top: 1px solid rgba(27, 42, 74, 0.1);
 }
 
 /* --- RESEARCH CARDS ON HOME (larger figures than the Research/Publications archive) --- */
@@ -1023,11 +793,5 @@ html { scroll-behavior: smooth; }
   background: #F8FAFC;
   padding: 6px;
   display: block;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.pub-card-figure:hover svg {
-  transform: scale(1.03);
-  box-shadow: 0 4px 12px rgba(27, 42, 74, 0.12);
 }
 

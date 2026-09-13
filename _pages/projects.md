@@ -10,7 +10,7 @@ Selected software projects. Full list on [GitHub](https://github.com/alec-glisma
 
 ---
 
-<div class="project-card reveal" markdown="1">
+<div class="project-card" markdown="1">
 
 <img src="/assets/images/openadmet.png" alt="OpenADMET logo" class="project-card-img project-card-img--logo">
 
@@ -30,7 +30,7 @@ Multi-architecture benchmarking pipeline for predicting drug absorption, distrib
 
 </div>
 
-<div class="project-card reveal" style="transition-delay: 0.1s" markdown="1">
+<div class="project-card" markdown="1">
 
 <img src="https://raw.githubusercontent.com/alec-glisman/DDPM-Enhanced-Sampling/main/images/32PAA_32Ca_32Na_64Cl_NVTeqbm.png" alt="Polyelectrolyte simulation snapshot" class="project-card-img">
 
@@ -50,7 +50,7 @@ Generative framework using denoising diffusion probabilistic models (DDPMs) to s
 
 </div>
 
-<div class="project-card reveal" style="transition-delay: 0.2s" markdown="1">
+<div class="project-card" markdown="1">
 
 <img src="https://raw.githubusercontent.com/alec-glisman/Swimming-in-Potential-Flow/main/docs/images/collinear_swimmer_white_background.png" alt="Collinear swimmer in potential flow" class="project-card-img">
 
@@ -70,7 +70,7 @@ Companion code for the *Journal of Fluid Mechanics* paper on self-propulsion in 
 
 </div>
 
-<div class="project-card reveal" style="transition-delay: 0.3s" markdown="1">
+<div class="project-card" markdown="1">
 
 <img src="https://raw.githubusercontent.com/alec-glisman/Analysis-Polyelectrolyte-Surface-Adsorption/main/images/32PAA_32Ca_32Na_64Cl_NVTeqbm.png" alt="Polyelectrolyte surface adsorption simulation" class="project-card-img">
 
@@ -90,7 +90,7 @@ High-performance analysis pipeline for polyelectrolyte molecular dynamics trajec
 
 </div>
 
-<div class="project-card reveal" style="transition-delay: 0.4s" markdown="1">
+<div class="project-card" markdown="1">
 
 <img src="/assets/images/gromacs.png" alt="GROMACS logo" class="project-card-img project-card-img--logo">
 
