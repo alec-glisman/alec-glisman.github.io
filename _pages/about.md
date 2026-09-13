@@ -93,7 +93,7 @@ Enhanced-sampling MD revealing ion-ion correlations as the primary driver of pol
 
 <div class="reveal" style="transition-delay: 0.2s" markdown="1">
 
-[View all research areas →](/research/) · [Full publication list →](/publications/)
+[View all research areas →](/research/) | [Full publication list →](/publications/)
 
 </div>
 
