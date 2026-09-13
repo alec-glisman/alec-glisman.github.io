@@ -62,7 +62,7 @@ Student team: Samantha Alonso, Surya Appana, Ameya Kiwalkar, and Hilary Wang, me
 ### Attribution-Guided Genetic Operators for Drug Optimization
 <span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Drug Discovery</span>
 
-I informally advised David Li He, a post-baccalaureate researcher at Merck, on this generative AI project with Alan Cheng: using attribution scores to guide where a genetic algorithm modifies a molecule during drug optimization. The paper was accepted as an oral presentation at the ICML 2026 AI for Science workshop. **I'm thanked in the acknowledgments for helpful discussions — I am not an author on this work.**
+I informally advised a post-baccalaureate researcher at Merck on this generative AI project: using attribution scores to guide where a genetic algorithm modifies a molecule during drug optimization. The paper was accepted as an oral presentation at the ICML 2026 AI for Science workshop. **I'm thanked in the acknowledgments for helpful discussions — I am not an author on this work.**
 
 [Download paper here](/assets/files/2026-icml-attribution-guided-genetic-operators.pdf) | [OpenReview](https://openreview.net/pdf?id=ocDc3PfdAg)
 
