@@ -6,15 +6,9 @@ author_profile: true
 excerpt: "Research by Alec Glisman combining physics-based simulation, machine learning, and theoretical mechanics. Generative AI for drug discovery, polyelectrolyte complexation, microhydrodynamics, and lipid membrane mechanics."
 ---
 
-<div class="hex-bg" style="padding: 0.5em 0; margin-bottom: 0.5em;">
-
 My work sits at the intersection of physics-based simulation, machine learning, and molecular design. I came to drug discovery through soft matter physics, first studying how lipid membranes deform, then how charged polymers and multivalent ions interact in aqueous solution. That grounding in molecular-scale physics shapes how I approach generative AI and property prediction for drug candidates. I care about more than predictive accuracy. I want to understand <em>why</em> molecules behave as they do and use that understanding to guide design.
 
-</div>
-
-<div class="section-divider" aria-hidden="true"></div>
-
-<div class="research-card reveal" style="transition-delay: 0s">
+<div class="research-card">
 <i class="fas fa-brain card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
@@ -74,7 +68,7 @@ A drug candidate must be potent, selective, safe, metabolically stable, and poss
 </div>
 </div>
 
-<div class="research-card reveal" style="transition-delay: 0.05s">
+<div class="research-card">
 <i class="fas fa-chart-line card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
@@ -84,7 +78,7 @@ A drug candidate must be potent, selective, safe, metabolically stable, and poss
 
 I built an automated benchmarking and deployment pipeline for predicting absorption, distribution, metabolism, excretion, and toxicity (ADMET) endpoints across multiple therapeutic programs. The pipeline spans gradient-boosted trees, message-passing neural networks, and foundation models. In my experience, careful data curation and splitting drive model quality more than architecture selection. I use clustering-based scaffold splits and temporal splits to approximate the out-of-distribution challenges of real drug discovery, and statistical hypothesis testing to provide grounded architecture selection for each endpoint. These models are deployed directly to medicinal chemists for real-time property predictions and serve as reward functions for generative molecular design. As independent external validation, I applied similar pipelines to the [OpenADMET-ExpansionRx Blind Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) and ranked **25th among 100 finalists** across 9 ADMET endpoints.
 
-**Leaderboard:** [OpenADMET-ExpansionRx Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) · **Code:** [OpenADMET-ExpansionRx-Blind-Challenge](https://github.com/alec-glisman/OpenADMET-ExpansionRx-Blind-Challenge)
+**Leaderboard:** [OpenADMET-ExpansionRx Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) | **Code:** [OpenADMET-ExpansionRx-Blind-Challenge](https://github.com/alec-glisman/OpenADMET-ExpansionRx-Blind-Challenge)
 
 </div>
 <figure class="pub-card-figure">
@@ -129,7 +123,7 @@ I built an automated benchmarking and deployment pipeline for predicting absorpt
 </div>
 </div>
 
-<div class="research-card reveal" style="transition-delay: 0.1s">
+<div class="research-card">
 <i class="fas fa-atom card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
@@ -139,7 +133,7 @@ I built an automated benchmarking and deployment pipeline for predicting absorpt
 
 Charged polymers (polyelectrolytes) in water bind multivalent ions like Ca²⁺, a property exploited in water softening, drug delivery, and scale inhibition. Yet the molecular mechanisms underlying ion-mediated chain-chain attraction remained elusive. Using well-tempered metadynamics and Hamiltonian replica exchange, I calculated binding isotherms and free-energy landscapes for Ca²⁺ on poly(acrylic acid). Increasing Ca²⁺ concentrations induced attraction between chains, but the binding energy was not contingent on the number of ion bridges formed; instead, correlations between chelated ions were the primary driver. At high ionic strengths, electrostatic screening significantly reduced ion bridging. Surface adsorption studies showed that water-mediated hydrogen bonds and ion bridges through interfacial water, not direct polymer-surface contacts, govern binding on CaCO₃. This toolkit was extended to copolymers of acrylic acid with vinyl acetate and vinyl alcohol, and to polypeptides of aspartate and glutamate. This work was conducted in collaboration with Dow Chemical.
 
-**Key papers:** [Langmuir 2025](/publications/2025-langmuir-binding-modes) · [Macromolecules 2024](/publications/2024-macromolecules-polyelectrolyte) · [Langmuir 2024](/publications/2024-langmuir-adsorption-isotherm)
+**Key papers:** [Langmuir 2025](/publications/2025-langmuir-binding-modes) | [Macromolecules 2024](/publications/2024-macromolecules-polyelectrolyte) | [Langmuir 2024](/publications/2024-langmuir-adsorption-isotherm)
 
 </div>
 <figure class="pub-card-figure">
@@ -149,7 +143,7 @@ Charged polymers (polyelectrolytes) in water bind multivalent ions like Ca²⁺,
 </div>
 </div>
 
-<div class="research-card reveal" style="transition-delay: 0.15s">
+<div class="research-card">
 <i class="fas fa-project-diagram card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
@@ -169,7 +163,7 @@ Polyelectrolyte simulations produce high-dimensional free-energy landscapes wher
 </div>
 </div>
 
-<div class="research-card reveal" style="transition-delay: 0.2s">
+<div class="research-card">
 <i class="fas fa-water card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
@@ -189,7 +183,7 @@ Schools of fish, flocks of birds, and bacterial colonies all display spontaneous
 </div>
 </div>
 
-<div class="research-card reveal" style="transition-delay: 0.25s">
+<div class="research-card">
 <i class="fas fa-dna card-icon"></i>
 <div class="pub-card-inner">
 <div class="pub-card-body" markdown="1">
