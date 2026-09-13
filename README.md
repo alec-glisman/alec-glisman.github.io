@@ -21,7 +21,7 @@ docker compose up dev
 
 ### Site Source Files
 
-```
+```text
 ├── _config.yml                  # Main Jekyll configuration
 ├── _config.dev.yml              # Development overrides (expanded SCSS, no analytics)
 │
@@ -149,7 +149,7 @@ docker compose run test make clean               # Clean cache
 ### Test Categories
 
 | Category | Purpose | Duration | Files |
-|----------|---------|----------|-------|
+| ---------- | --------- | ---------- | ------- |
 | **Unit** | Source file validation (Jekyll build, YAML, front matter) | ~5-10s | `unit/` |
 | **Integration** | HTML structure and content verification | ~10-15s | `integration/` |
 | **Acceptance** | HTTP server, page status, WCAG accessibility | ~30-40s | `acceptance/` |
@@ -257,7 +257,7 @@ git push origin main
 ## Performance
 
 | Task | Duration |
-|------|----------|
+| ------ | ---------- |
 | Unit tests only | ~5-10s |
 | Full test suite | ~2-3 min |
 | Jekyll build | ~5-10s |
