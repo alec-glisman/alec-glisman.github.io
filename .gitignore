@@ -47,4 +47,5 @@ tests/fixtures/
 FIXME.md
 FIXME_2
 docs/
+.claude/worktrees/
 
