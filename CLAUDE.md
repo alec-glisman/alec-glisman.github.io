@@ -290,3 +290,13 @@ See [`tests/README.md`](./tests/README.md) for full test documentation.
 
 - If you are modifying or writing new content, please refer to the [Scientific Writer Guidelines](./CLAUDE.scientific-writer.md) for best practices on tone, style, and formatting as well as how to do proper citations and maintain consistency across the site.
 - For environment setup details, see [`SETUP.md`](./SETUP.md)
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live as GitHub issues in this repo (`alec-glisman/alec-glisman.github.io`), managed via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Single-context layout — a root `CONTEXT.md` + `docs/adr/` (created lazily as terms/decisions are resolved; none exist yet). See `docs/agents/domain.md`.
