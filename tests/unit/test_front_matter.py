@@ -32,8 +32,8 @@ class TestPublicationFrontMatter:
         return sorted(publications_dir.glob("*.md"))
 
     def test_publication_count(self, publication_files):
-        """Test that exactly 5 publications exist."""
-        assert len(publication_files) == 5, f"Expected 5 publications, found {len(publication_files)}"
+        """Test that exactly 6 publications exist."""
+        assert len(publication_files) == 6, f"Expected 6 publications, found {len(publication_files)}"
 
     def test_all_publications_have_yaml_frontmatter(self, publication_files):
         """Test that all publication files have valid YAML front matter."""
