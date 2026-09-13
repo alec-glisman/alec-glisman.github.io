@@ -63,6 +63,7 @@ I apply generative AI and physics-based simulation to design and optimize small-
   <div class="proof-strip__item">
     <span class="proof-strip__value">5</span>
     <span class="proof-strip__label">Peer-reviewed publications</span>
+    <span class="proof-strip__detail">+ 1 preprint (ChemRxiv 2026)</span>
   </div>
   <div class="proof-strip__item">
     <span class="proof-strip__value">25<span class="proof-strip__value-sub">/100</span></span>
@@ -104,6 +105,42 @@ Automated benchmarking pipeline across multiple architectures for ADMET predicti
 <figure class="pub-card-figure pub-card-figure--schematic">
   {% include schematic-multi-arch-benchmarking.svg %}
   <figcaption>Multi-architecture benchmarking</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="research-card research-card--home" markdown="1">
+<div class="pub-card-inner">
+<div class="pub-card-body" markdown="1">
+
+### [CheMeleon-Rxn: Reaction Property Foundation Model](/research/#chemeleon-rxn)
+
+<span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Cheminformatics</span>
+
+Pre-trained on ~2M reactions, fine-tuned for reaction property prediction. <span class="achievement">Best-or-tied-best on 7 of 8 low-data benchmarks</span>.
+
+</div>
+<figure class="pub-card-figure">
+  <img src="/assets/images/2026-chemeleon-rxn-toc-graphic.png" alt="CheMeleon-Rxn: pre-training a reaction graph neural network on 2 million reactions via descriptor regression, then fine-tuning for reaction property prediction">
+  <figcaption>CheMeleon-Rxn pre-training</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="research-card research-card--home" markdown="1">
+<div class="pub-card-inner">
+<div class="pub-card-body" markdown="1">
+
+### [Mentoring & Student Research](/research/#mentoring--student-research)
+
+<span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Drug Discovery</span>
+
+Co-mentor UC Berkeley Data Science Discovery teams on AI/ML for drug discovery. <span class="achievement">Research and Storytelling Award</span>, CDSS Spring 2026 symposium.
+
+</div>
+<figure class="pub-card-figure">
+  <img src="/assets/images/2026-cds-agents-in-the-loop-poster.jpg" alt="Agents in the Loop for Small Molecule Drug Design: award-winning student poster from UC Berkeley's Data Science Discovery program">
+  <figcaption>Award-winning student poster</figcaption>
 </figure>
 </div>
 </div>
