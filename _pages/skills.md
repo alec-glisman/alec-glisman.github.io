@@ -28,6 +28,8 @@ excerpt: "Technical skills of Alec Glisman spanning machine learning, drug disco
 <span class="skill-tag">Scikit-learn</span>
 <span class="skill-tag">Optuna</span>
 <span class="skill-tag">Uncertainty Quantification</span>
+<span class="skill-tag">Active Learning</span>
+<span class="skill-tag">Bayesian Optimization</span>
 </div>
 
 <div class="skill-group">
@@ -44,6 +46,7 @@ excerpt: "Technical skills of Alec Glisman spanning machine learning, drug disco
 <span class="skill-tag">ECFP Fingerprints</span>
 <span class="skill-tag">Virtual Screening</span>
 <span class="skill-tag">Ligand Docking</span>
+<span class="skill-tag">Agentic Workflows</span>
 <span class="skill-tag">RDKit</span>
 <span class="skill-tag">Chemprop</span>
 <span class="skill-tag">Schrödinger Suite</span>
