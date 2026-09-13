@@ -78,9 +78,11 @@ A drug candidate must be potent, selective, safe, metabolically stable, and poss
 
 I built an automated benchmarking and deployment pipeline for predicting absorption, distribution, metabolism, excretion, and toxicity (ADMET) endpoints across multiple therapeutic programs. The pipeline spans gradient-boosted trees, message-passing neural networks, and foundation models. In my experience, careful data curation and splitting drive model quality more than architecture selection. I use clustering-based scaffold splits and temporal splits to approximate the out-of-distribution challenges of real drug discovery, and statistical hypothesis testing to provide grounded architecture selection for each endpoint. These models are deployed directly to medicinal chemists for real-time property predictions and serve as reward functions for generative molecular design. As independent external validation, I applied similar pipelines to the [OpenADMET-ExpansionRx Blind Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) and ranked **25th among 100 finalists** across 9 ADMET endpoints.
 
-In a related collaboration with Merck colleagues, we developed CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts descriptor-regression pre-training to condensed graphs of reaction. Pre-training on ~2 million reactions and fine-tuning on small property datasets gave best-or-tied-best performance on seven of eight low-data reaction property benchmarks, spanning activation energies, reaction enthalpies, yields, and rate coefficients.
+In a related collaboration with Merck colleagues, we developed **CheMeleon-Rxn**, a pre-trained foundation model for reaction property prediction that adapts descriptor-regression pre-training to condensed graphs of reaction. Pre-training on ~2 million reactions and fine-tuning on small property datasets gave best-or-tied-best performance on seven of eight low-data reaction property benchmarks, spanning activation energies, reaction enthalpies, yields, and rate coefficients.
 
-**Key paper:** [ChemRxiv 2026](/publications/2026-chemeleon-rxn-pretraining) | **Leaderboard:** [OpenADMET-ExpansionRx Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) | **Code:** [OpenADMET-ExpansionRx-Blind-Challenge](https://github.com/alec-glisman/OpenADMET-ExpansionRx-Blind-Challenge)
+**Key paper:** [ChemRxiv 2026](/publications/2026-chemeleon-rxn-pretraining) | **Code:** [alec-glisman/chemeleon-rxn](https://github.com/alec-glisman/chemeleon-rxn)
+
+**Leaderboard:** [OpenADMET-ExpansionRx Challenge](https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge) | **Code:** [OpenADMET-ExpansionRx-Blind-Challenge](https://github.com/alec-glisman/OpenADMET-ExpansionRx-Blind-Challenge)
 
 </div>
 <figure class="pub-card-figure">
@@ -121,6 +123,8 @@ In a related collaboration with Merck colleagues, we developed CheMeleon-Rxn, a 
     <text x="142" y="42" text-anchor="middle" font-size="6.5" font-family="Outfit, sans-serif" fill="#1B2A4A" opacity="0.5">ADMET</text>
   </svg>
   <figcaption>Multi-architecture benchmarking</figcaption>
+  <img src="/assets/images/2026-chemeleon-rxn-toc-graphic.png" alt="CheMeleon-Rxn: pre-training a reaction graph neural network on 2 million reactions via descriptor regression, then fine-tuning for reaction property prediction" style="margin-top: 0.6em;">
+  <figcaption>CheMeleon-Rxn pre-training</figcaption>
 </figure>
 </div>
 </div>
@@ -213,10 +217,14 @@ Lipid membranes are unusual materials. Lipids flow in-plane as a two-dimensional
 ### Mentoring &amp; Student Research
 <span class="research-badge research-badge--ai">AI/ML</span><span class="research-badge research-badge--drug">Drug Discovery</span>
 
-Alongside my own research, I co-mentor student teams in UC Berkeley's Data Science Discovery program on AI/ML projects relevant to drug discovery, an ongoing collaboration that has now involved close to 20 students across five projects over two terms. One project, *Agents in the Loop for Small Molecule Drug Design*, won a Research and Storytelling Award at the CDSS Data Discovery spring symposium (Spring 2026), recognizing the student team's work and presentation alongside its mentoring team of five from Merck.
+Alongside my own research, I co-mentor student teams in UC Berkeley's Data Science Discovery program on AI/ML projects relevant to drug discovery, an ongoing collaboration that has now involved close to 20 students across five projects over three semesters. One project, *Agents in the Loop for Small Molecule Drug Design*, won a Research and Storytelling Award at the CDSS Data Discovery spring symposium (Spring 2026), recognizing the student team's work and presentation alongside its mentoring team of five from Merck.
 
 **Poster:** [Agents in the Loop for Small Molecule Drug Design](https://cdss.berkeley.edu/project/agents-loop-small-molecule-drug-design) | **More:** [Mentoring](/mentoring/)
 
 </div>
+<figure class="pub-card-figure">
+  <img src="/assets/images/2026-cds-agents-in-the-loop-poster.jpg" alt="Agents in the Loop for Small Molecule Drug Design: award-winning student poster from UC Berkeley's Data Science Discovery program">
+  <figcaption>Award-winning student poster</figcaption>
+</figure>
 </div>
 </div>
