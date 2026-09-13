@@ -662,31 +662,6 @@ h3 {
 /* Graceful degradation: no-JS sees content normally */
 .no-js .reveal { opacity: 1; transform: none; }
 
-/* --- HERO INTRO (about page intro paragraph) --- */
-.hero-intro {
-  position: relative;
-  padding: 1.4em 1.75em;
-  border-radius: 0 10px 10px 0;
-  border-left: 3px solid rgba(14, 165, 201, 0.6);
-  background: linear-gradient(
-    135deg,
-    rgba(14, 165, 201, 0.05) 0%,
-    rgba(27, 42, 74, 0.02) 55%,
-    transparent 100%
-  );
-  margin-bottom: 1.5em;
-
-  p {
-    margin-bottom: 0.75em;
-    font-size: 0.96em;
-    line-height: 1.7;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-  }
-}
-
 /* --- BODY BACKGROUND --- */
 body { background-color: #F8FAFC; }
 
@@ -789,7 +764,28 @@ html { scroll-behavior: smooth; }
   background-position: center;
 }
 
-/* --- HERO WRAPPER (About page: icon column + hero text) --- */
+/* --- HOME HERO (identity authority statement) --- */
+.hero-authority {
+  margin-bottom: 1.75em;
+
+  h1 {
+    font-size: clamp(2em, 4vw, 2.75em);
+    font-weight: 700;
+    color: #1B2A4A;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.15em;
+  }
+
+  h3 {
+    color: #0B7C97;
+    font-weight: 600;
+    font-size: 1.15em;
+    margin: 0;
+  }
+}
+
+/* --- HERO INTRO BOX (icon column + intro paragraph, home hero) --- */
 .hero-wrapper {
   display: flex;
   align-items: stretch;
@@ -804,7 +800,6 @@ html { scroll-behavior: smooth; }
   }
 }
 
-/* --- HERO ICON COLUMN --- */
 .hero-icon-column {
   display: flex;
   flex-direction: column;
@@ -859,12 +854,131 @@ html { scroll-behavior: smooth; }
   }
 }
 
-/* --- HERO BACKGROUND ACCENT ICONS (faint decorative) --- */
-.hero-bg-icon {
-  position: absolute;
-  opacity: 0.06;
-  pointer-events: none;
-  z-index: 0;
+.hero-intro {
+  position: relative;
+  padding: 1.4em 1.75em;
+  border-radius: 0 10px 10px 0;
+  border-left: 3px solid rgba(14, 165, 201, 0.6);
+  background: linear-gradient(
+    135deg,
+    rgba(14, 165, 201, 0.05) 0%,
+    rgba(27, 42, 74, 0.02) 55%,
+    transparent 100%
+  );
+
+  p {
+    margin-bottom: 0.75em;
+    font-size: 0.96em;
+    line-height: 1.7;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+/* --- PROOF STRIP (quantified credibility band, home hero) --- */
+.proof-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-image: linear-gradient(135deg, #1B2A4A 0%, #1E3057 50%, #243454 100%);
+  border-radius: 10px;
+  padding: 1.6em 0.5em;
+  margin-bottom: 1.5em;
+  box-shadow: 0 10px 24px rgba(27, 42, 74, 0.22), 0 2px 6px rgba(27, 42, 74, 0.15);
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 1.5em;
+    right: 1.5em;
+    height: 2px;
+    background: linear-gradient(90deg, #0EA5C9 0%, rgba(14, 165, 201, 0) 100%);
+    border-radius: 0 0 2px 2px;
+  }
+}
+
+.proof-strip__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 0.9em;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+
+  &:first-child { border-left: none; }
+}
+
+.proof-strip__value {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.85em;
+  color: #FFFFFF;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.proof-strip__value-sub {
+  font-size: 0.5em;
+  font-weight: 500;
+  color: #0EA5C9;
+}
+
+.proof-strip__label {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.74em;
+  font-weight: 500;
+  color: #A9BAD1;
+  line-height: 1.4;
+  margin-top: 0.4em;
+}
+
+.proof-strip__detail {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.64em;
+  font-weight: 400;
+  color: rgba(169, 186, 209, 0.75);
+  line-height: 1.4;
+  margin-top: 0.35em;
+}
+
+@media (max-width: 600px) {
+  .proof-strip {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1.3em;
+  }
+
+  .proof-strip__item {
+    border-left: none;
+
+    &:nth-child(n+3) {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 1.1em;
+    }
+  }
+}
+
+/* --- RESEARCH CARDS ON HOME (larger figures than the Research/Publications archive) --- */
+.research-card--home .pub-card-figure {
+  width: 220px;
+
+  img,
+  svg {
+    height: 168px;
+  }
+}
+
+@media (max-width: 600px) {
+  .research-card--home .pub-card-figure {
+    width: 100%;
+
+    img,
+    svg {
+      height: 200px;
+    }
+  }
 }
 
 /* --- SKILL TAG PRIMARY VARIANT --- */

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "_sass/_custom.scss"
+        ],
+        "createdAt": "2026-09-13T17:28:37.605Z",
+        "reason": "User confirmed: explicitly chose to restore the old .hero-intro tinted box with its teal left border (same earned signature already used on research-card/project-card in this file)"
+      }
+    ]
+  }
+}

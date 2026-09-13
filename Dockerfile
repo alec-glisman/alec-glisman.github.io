@@ -36,8 +36,10 @@ COPY . .
 
 EXPOSE 4000 35729
 
-# Live-reload server bound to 0.0.0.0 so Docker port mapping works
-CMD ["bundle", "exec", "jekyll", "liveserve", "--host", "0.0.0.0", "--livereload-port", "35729"]
+# Live-reload server bound to 0.0.0.0 so Docker port mapping works.
+# --config loads _config.dev.yml on top of _config.yml so asset URLs point at
+# localhost instead of the production url (https://alec-glisman.github.io).
+CMD ["bundle", "exec", "jekyll", "liveserve", "--host", "0.0.0.0", "--livereload-port", "35729", "--config", "_config.yml,_config.dev.yml"]
 
 # ──────────────────────────────────────────────
 # Stage 3: build — produce the static _site/

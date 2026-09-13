@@ -35,7 +35,7 @@ excerpt: "Technical skills of Alec Glisman spanning machine learning, drug disco
 <div class="skill-group reveal" style="transition-delay: 0.1s">
 {% include domain-icons.html icon="drug" size="48" class="skill-group__icon" %}
 <h3><i class="fas fa-pills"></i>Drug Discovery & Molecular Design</h3>
-<p>Applied daily across structure-based and ligand-based design programs, from hit finding through lead optimization.</p>
+<p>Applied daily to lead optimization — multi-parameter optimization across structure-based and ligand-based design programs.</p>
 <span class="skill-tag">Structure-Based Drug Design (SBDD)</span>
 <span class="skill-tag">Ligand-Based Drug Design (LBDD)</span>
 <span class="skill-tag">De Novo Generation</span>
