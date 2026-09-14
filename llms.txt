@@ -1,0 +1,24 @@
+---
+permalink: /llms.txt
+layout: null
+sitemap: false
+---
+# {{ site.author.name }}
+
+> {{ site.description }}
+
+## About
+- [About / bio]({{ site.url }}/)
+- [Research overview]({{ site.url }}/research/)
+- [Experience]({{ site.url }}/experience/)
+- [Skills]({{ site.url }}/skills/)
+
+## Publications
+{% for pub in site.publications %}- [{{ pub.title }}]({{ site.url }}{{ pub.permalink }}) — {{ pub.venue }}, {{ pub.date | date: "%Y" }}
+{% endfor %}
+## Talks
+{% for talk in site.talks %}- [{{ talk.title }}]({{ site.url }}{{ talk.permalink }}) — {{ talk.venue }}, {{ talk.date | date: "%Y" }}
+{% endfor %}
+## Teaching
+{% for course in site.teaching %}- [{{ course.title }}]({{ site.url }}{{ course.permalink }}) — {{ course.venue }}, {{ course.date | date: "%Y" }}
+{% endfor %}

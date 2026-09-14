@@ -62,13 +62,17 @@ facebook:
   username:
   app_id:
   publisher:
-og_image: # Open Graph/Twitter default site image
+og_image: profile.png # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type: # Person or Organization (defaults to Person)
-  name: # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type: Person
+  name: "Alec Glisman"
+  links:
+    - "https://scholar.google.com/citations?view_op=list_works&hl=en&user=wGifpRQAAAAJ"
+    - "https://orcid.org/0000-0001-9677-1958"
+    - "https://github.com/alec-glisman"
+    - "https://www.linkedin.com/in/alec-glisman"
 
 # Analytics
 analytics:
