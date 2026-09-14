@@ -648,6 +648,13 @@ a {
   &:visited { color: mix(#0369A1, #6B7280, 60%); }
 }
 
+/* Nav/masthead links keep their own color regardless of visited state */
+.masthead a:visited,
+.nav__list a:visited,
+.greedy-nav a:visited {
+  color: inherit;
+}
+
 /* --- ANCHOR LINKS (hover permalink on headings) --- */
 .anchor-link {
   opacity: 0;
